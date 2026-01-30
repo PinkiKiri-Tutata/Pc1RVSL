@@ -19,6 +19,10 @@ public class Main {
         System.out.println("En crear");
         System.out.println("Repositorio");
         System.out.println("Usando Git");
+        System.out.println("Te pienso te pienso tanto");
+        System.out.println("Y te amo y te amo tanto");
+        System.out.println("Te amo mi Yeslii");
+        System.out.println("YESLIIIIIIIIII");
     }
     
 }
